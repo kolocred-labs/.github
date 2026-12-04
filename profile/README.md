@@ -8,9 +8,9 @@ What sets KoloCred apart from other savings-circle apps: the savings record is t
 
 | Repo | What it is |
 | --- | --- |
-| [`kolocred-contracts`](https://github.com/KoloCred/kolocred-contracts) | Soroban smart contracts (Rust) |
-| [`kolocred-app`](https://github.com/KoloCred/kolocred-app) | Mobile app (React Native, Expo) |
-| [`kolocred-credit-api`](https://github.com/KoloCred/kolocred-credit-api) | TypeScript service (Fastify, PostgreSQL) |
+| [`kolocred-contracts`](https://github.com/kolocred-labs/kolocred-contracts) | Soroban smart contracts (Rust) |
+| [`kolocred-app`](https://github.com/kolocred-labs/kolocred-app) | Mobile app (React Native, Expo) |
+| [`kolocred-credit-api`](https://github.com/kolocred-labs/kolocred-credit-api) | TypeScript service (Fastify, PostgreSQL) |
 
 ## Contributing
 
